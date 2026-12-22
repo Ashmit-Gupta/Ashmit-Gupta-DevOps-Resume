@@ -10,7 +10,7 @@
 
 ## My Resume
 
-![Ashmit Gupta Resume](./resume-preview.png)
+![Ashmit Gupta Resume](./resume-preview.jpg)
 
 ---
 
