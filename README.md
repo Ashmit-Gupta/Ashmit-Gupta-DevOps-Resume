@@ -1,22 +1,17 @@
-# Ashmit Gupta
 
+# Ashmit Gupta
 ### Software Engineer | DevOps & Cloud Engineer
 
-AWS • Kubernetes • Terraform • Docker • CI/CD • GitOps • Cloud Infrastructure
+**AWS | Kubernetes | Terraform | Docker | CI/CD | GitOps**
 
-Building reliable, scalable infrastructure and automated deployment workflows.
-
----
-
-## Resume
-
-📄 **[View My Resume](https://ashmit-gupta.github.io/Ashmit-Gupta-DevOps-Resume/)**
-
-📥 **[Download Resume (PDF)](./Ashmit_Gupta_Dev_Ops_Resume.pdf)**
+[🌐 Portfolio](https://ashmit.xyz) · [💻 GitHub](https://github.com/Ashmit-Gupta) · [📄 Download Resume (PDF)](./Ashmit_Gupta_Dev_Ops_Resume.pdf)
 
 ---
 
-## Portfolio & Contact
+## My Resume
 
-- **Portfolio:** [ashmit.xyz](https://ashmit.xyz)
-- **GitHub:** [Ashmit-Gupta](https://github.com/Ashmit-Gupta)
+![Ashmit Gupta Resume](./resume-preview.png)
+
+---
+
+**Download:** [Ashmit_Gupta_Dev_Ops_Resume.pdf](./Ashmit_Gupta_Dev_Ops_Resume.pdf)
