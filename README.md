@@ -1,6 +1,6 @@
 
 # Ashmit Gupta
-### Software Engineer | DevOps & Cloud Engineer
+### DevOps & Cloud Engineer
 
 **AWS | Kubernetes | Terraform | Docker | CI/CD | GitOps**
 
